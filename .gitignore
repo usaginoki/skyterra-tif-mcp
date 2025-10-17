@@ -1,0 +1,11 @@
+.env
+
+.venv/
+
+.claude/
+
+__pycache__/
+
+preds/
+
+.mcp.json
